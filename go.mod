@@ -11,7 +11,7 @@ require (
 	github.com/charmbracelet/colorprofile v0.4.3
 	github.com/charmbracelet/x/ansi v0.12.0
 	github.com/fsnotify/fsnotify v1.10.1
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/mattn/go-runewidth v0.0.33
 	github.com/modelcontextprotocol/go-sdk v1.9.1
 	github.com/oracle/oci-go-sdk/v65 v65.133.0
